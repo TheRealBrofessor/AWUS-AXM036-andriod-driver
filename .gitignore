@@ -1,6 +1,5 @@
 # Build inputs / source trees (large, not project deliverables)
 src/kernel-msm-MMI-V1UBS35H.97-24-16/
-src/mt7921-main/
 src/*.tar.gz
 src/kernel-msm-*/
 
