@@ -1,0 +1,12 @@
+# Boston MT76/MT7921 kernel config fragment
+# Applies to Motorola kernel-msm 5.10.240 GKI (tag MMI-V1UBS35H.97-24-16)
+# Enables MediaTek Wi-Fi support for out-of-tree mt7921u build
+
+CONFIG_WLAN_VENDOR_MEDIATEK=y
+CONFIG_MT76_CORE=m
+CONFIG_MT76_LEDS=y
+CONFIG_MT76_USB=m
+CONFIG_MT76_CONNAC_LIB=m
+CONFIG_MT7921_COMMON=m
+CONFIG_MT7921U=m
+CONFIG_MT792x_LIB=m

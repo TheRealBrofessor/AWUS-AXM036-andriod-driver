@@ -1,0 +1,30 @@
+# Build inputs / source trees (large, not project deliverables)
+src/kernel-msm-MMI-V1UBS35H.97-24-16/
+src/mt7921-main/
+src/*.tar.gz
+src/kernel-msm-*/
+
+# Compiled modules (build output, regenerated)
+modules/
+*.ko
+*.ko.xz
+*.mod.c
+*.o
+.Module.symvers
+modules.order
+
+# Build artifacts
+artifacts/*.zip
+artifacts/*.tar.gz
+
+# Logs
+logs/*.log
+logs/*.dmesg
+
+# Magisk staging
+magisk/*
+
+# Editor / OS
+.*.swp
+.DS_Store
+Thumbs.db
